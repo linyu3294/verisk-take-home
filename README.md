@@ -46,3 +46,36 @@ VeriskTakeHome.sln                          # Main solution file
     ├── numbers.txt                         # Input: 2,4,6,8
     └── output.txt                          # Output: 4,16,36,64
 ```
+
+## Technical Notes
+
+### Solution File Structure
+The `VeriskTakeHome.sln` contains automatically generated configurations:
+
+**Project Entries** (created by `dotnet sln add`):
+```
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercise1_BackwardsCounter", 
+"Exercise1_BackwardsCounter\Exercise1_BackwardsCounter.csproj", "{GUID}"
+```
+
+**Build Configurations** (auto-generated for each project):
+```
+{PROJECT-GUID}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+{PROJECT-GUID}.Debug|Any CPU.Build.0 = Debug|Any CPU
+{PROJECT-GUID}.Release|Any CPU.ActiveCfg = Release|Any CPU  
+{PROJECT-GUID}.Release|Any CPU.Build.0 = Release|Any CPU
+```
+
+### How Files Were Created
+1. **Solution**: `dotnet new sln -n VeriskTakeHome`
+2. **Projects**: `dotnet new console/xunit -n ProjectName`
+3. **Add to Solution**: `dotnet sln add ProjectPath.csproj` (generates GUIDs & configurations)
+4. **Dependencies**: `dotnet add reference` (for test projects)
+
+### File Generation Timeline
+- `.sln` file: Created empty, populated when projects added
+- Project GUIDs: Generated automatically by `dotnet sln add`
+- Build configurations: Auto-created for Debug/Release on Any CPU
+- `.csproj` files: Created by `dotnet new` with framework targeting
+
+These configurations enable Visual Studio integration and solution-wide build operations.
