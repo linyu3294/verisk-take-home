@@ -9,6 +9,14 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercise2_MultiThreading", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercise2_MultiThreading.Tests", "Exercise2_MultiThreading.Tests\Exercise2_MultiThreading.Tests.csproj", "{AFD6C023-C854-4897-A1C7-B451053F6262}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercise3_RestApi", "Exercise3_RestApi\Exercise3_RestApi.csproj", "{396559BD-55CE-4787-9E33-23B87D5B2B18}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Exercise3_LambdaApi", "Exercise3_LambdaApi", "{6843F6EB-2540-411B-91C3-7A78DD51EF15}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{97CC0491-D8DF-407E-A357-F38AF721FE2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercise3_LambdaApi", "Exercise3_LambdaApi\src\Exercise3_LambdaApi\Exercise3_LambdaApi.csproj", "{37421633-B66E-4892-9C71-D4545A6AB41A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -30,5 +38,17 @@ Global
 		{AFD6C023-C854-4897-A1C7-B451053F6262}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{AFD6C023-C854-4897-A1C7-B451053F6262}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{AFD6C023-C854-4897-A1C7-B451053F6262}.Release|Any CPU.Build.0 = Release|Any CPU
+		{396559BD-55CE-4787-9E33-23B87D5B2B18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{396559BD-55CE-4787-9E33-23B87D5B2B18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{396559BD-55CE-4787-9E33-23B87D5B2B18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{396559BD-55CE-4787-9E33-23B87D5B2B18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{37421633-B66E-4892-9C71-D4545A6AB41A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37421633-B66E-4892-9C71-D4545A6AB41A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37421633-B66E-4892-9C71-D4545A6AB41A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37421633-B66E-4892-9C71-D4545A6AB41A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{97CC0491-D8DF-407E-A357-F38AF721FE2F} = {6843F6EB-2540-411B-91C3-7A78DD51EF15}
+		{37421633-B66E-4892-9C71-D4545A6AB41A} = {97CC0491-D8DF-407E-A357-F38AF721FE2F}
 	EndGlobalSection
 EndGlobal
