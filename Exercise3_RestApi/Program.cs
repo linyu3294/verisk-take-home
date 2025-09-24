@@ -3,24 +3,23 @@ using Exercise3_RestApi.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container
 builder.Services.AddOpenApi();
 builder.Services.AddSingleton<IProductService, ProductService>();
 
-// Configure to run on port 5100 as specified
 builder.WebHost.UseUrls("http://localhost:5100");
 
 var app = builder.Build();
-
-// Configure the HTTP request pipeline
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
 }
 
+
 app.UseHttpsRedirection();
 
-// Product API endpoints
+
+
+
 app.MapGet("/api/products", async (IProductService productService) =>
 {
     var products = await productService.GetAllProductsAsync();
@@ -70,5 +69,7 @@ app.MapDelete("/api/products/{id:int}", async (int id, IProductService productSe
 })
 .WithName("DeleteProduct")
 .WithSummary("Deletes a product");
+
+
 
 app.Run();
