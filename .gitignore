@@ -33,3 +33,6 @@ bld/
 project.lock.json
 project.fragment.lock.json
 artifacts/
+
+# Output files
+Data/output.txt
