@@ -29,6 +29,25 @@ dotnet run --project Exercise2_MultiThreading -- Data/numbers.txt Data/output.tx
 # Reads: 2,4,6,8 → Writes: 4,16,36,64
 ```
 
+### Exercise 3 (REST API)
+```bash
+# Traditional ASP.NET Core Web API (runs on localhost:5100)
+dotnet run --project Exercise3_RestApi
+
+# AWS Lambda version
+dotnet run --project Exercise3_LambdaApi/src/Exercise3_LambdaApi
+```
+
+**API Endpoints:**
+- `GET /api/products` - Returns all products
+- `GET /api/products/{id}` - Returns a specific product  
+- `POST /api/products` - Adds a new product
+- `PUT /api/products/{id}` - Updates a product
+- `DELETE /api/products/{id}` - Deletes a product
+
+**AWS Deployment:**
+See `terraform/` directory for Infrastructure as Code deployment to AWS Lambda + API Gateway + DynamoDB.
+
 ### Tests
 ```bash
 dotnet test
@@ -42,9 +61,14 @@ VeriskTakeHome.sln                          # Main solution file
 ├── Exercise1_BackwardsCounter/             # Exercise 1: Countdown program
 ├── Exercise2_MultiThreading/               # Exercise 2: Async file processing  
 ├── Exercise2_MultiThreading.Tests/         # Unit tests for Exercise 2
-└── Data/                                   # Test data files
+├── Exercise3_RestApi/                      # Exercise 3: Traditional ASP.NET Core Web API
+├── Exercise3_LambdaApi/                    # Exercise 3: AWS Lambda version
+├── terraform/                              # Infrastructure as Code for AWS deployment
+└── Data/                                   # Test data files & documentation
     ├── numbers.txt                         # Input: 2,4,6,8
-    └── output.txt                          # Output: 4,16,36,64
+    ├── output.txt                          # Output: 4,16,36,64
+    ├── AWS_Migration_Plan.md               # Microservices migration plan
+    └── AWS_Migration_Plan.docx             # Migration plan (Word document)
 ```
 
 ## Technical Notes
