@@ -2,8 +2,8 @@
 
 - Your Name: Yu Lin 
 - Date Taking Test: 09/24/2025
-- Start Time: 9:14 AM EST
-- Finish Time:
+- Start Time: 7:14 AM EST
+- Finish Time: 2:58 PM EST
 - Any Comments You Wish to Make:
 
 ---
@@ -62,13 +62,9 @@ VeriskTakeHome.sln                          # Main solution file
 ├── Exercise2_MultiThreading/               # Exercise 2: Async file processing  
 ├── Exercise2_MultiThreading.Tests/         # Unit tests for Exercise 2
 ├── Exercise3_RestApi/                      # Exercise 3: Traditional ASP.NET Core Web API
-├── Exercise3_LambdaApi/                    # Exercise 3: AWS Lambda version
-├── terraform/                              # Infrastructure as Code for AWS deployment
 └── Data/                                   # Test data files & documentation
     ├── numbers.txt                         # Input: 2,4,6,8
     ├── output.txt                          # Output: 4,16,36,64
-    ├── AWS_Migration_Plan.md               # Microservices migration plan
-    └── AWS_Migration_Plan.docx             # Migration plan (Word document)
 ```
 
 ## Technical Notes
