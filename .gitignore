@@ -1,0 +1,35 @@
+verisk-take-home.txt
+
+# .NET build artifacts - exclude binaries (.exe, .dll) and debug files (bin/, obj/)
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
